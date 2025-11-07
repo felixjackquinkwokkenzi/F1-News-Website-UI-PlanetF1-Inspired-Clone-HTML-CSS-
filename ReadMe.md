@@ -10,6 +10,11 @@ This is purely a personal learning and UI/UX practice exercise.
 
 ---
 
+## Live Demo
+👉 [Live Demo](https://felixjackquinkwokkenzi.github.io/F1-News-Website-UI-PlanetF1-Inspired-Clone-HTML-CSS-/)
+
+---
+
 ## Tech Stack
 
 - HTML5
